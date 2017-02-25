@@ -17,3 +17,24 @@ adds a component to the entity. Warning you can have multiple components with th
 
 get all components with the speicified tag
 
+
+## hasComponent(tag: String):Bool
+
+check if the entity has components with the given tag
+
+## removeComponent(tag:String):void
+
+remove a component with the given tag
+
+## getAllComponents():cxComponent[]
+
+get a list of components attached to the entity
+
+## destroy():void
+
+Remove the entity from the world
+
+## getWorld(): cxWorld
+
+get the world the entity is attached to
+
