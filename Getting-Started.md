@@ -25,6 +25,22 @@ the fancy features from ES6 we need babel to transpile it.
         .pipe(gulp.dest('dist'));
     });
 
+## Start Complex
+Now in our entrypoint which is `src/App.js` we have to setup our complex instance, load our desired scene and start the rendering.
+
+
+    import {Complex} from 'complex-engine';
+    import MainScene from './Scene/MainScene';
+
+    let cx = new Complex();
+
+    window.onload = () => {
+    let scene = new MainScene();
+    cx.loadScene(scene);
+
+    cx.start();
+    };
+
 
 # Project Setup
 
