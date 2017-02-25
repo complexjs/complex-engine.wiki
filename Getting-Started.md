@@ -35,13 +35,31 @@ Now in our entrypoint which is `src/App.js` we have to setup our complex instanc
     let cx = new Complex();
 
     window.onload = () => {
-    let scene = new MainScene();
-    cx.loadScene(scene);
-
-    cx.start();
+        let scene = new MainScene();
+        cx.loadScene(scene);
+    
+        cx.start();
     };
 
+## Create the cxScene
 
-# Project Setup
+Now the only thing we need until we can start to code our game, is to create the scene we wan to render
 
-# Create basic app
+
+    'use strict';
+    
+    import {cxScene, cxEntity} from 'complex-engine';
+    
+    export default class MainScene extends cxScene {
+        constructor() {
+            super("MainScene");
+        }
+    
+        load() {
+            // Here we create all the required entities, load the used systems.
+            ...
+            
+            //At the end we have to call
+            this.world.init();
+        }
+    };
