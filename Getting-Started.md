@@ -1,7 +1,5 @@
-# Install
+# Installation
 
-# Build
+# Project Setup
 
-# Create Scene
-
-# Use Modules
+# Create basic app
