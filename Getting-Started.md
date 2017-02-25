@@ -1,5 +1,31 @@
 # Installation
 
+* Create a new empty folder for your project
+* Create a new `package.json` for your project
+* Install npm dependencies gulp, browserify, babelify, babel-preset-es2015, complex-engine
+* Create an basic HTML file
+* Create the `src` folder. In here you gamecode will be created
+* Create an `src/App.js`. This will be the entrypoint of your game
+* Create a new scene in `src/Scene/MyNewScene.js`
+
+Now we are ready to start coding
+
+## Setup Gulp
+Since it should run in the browser we need to bundle our app/game with browserify. And since wi want to use
+the fancy features from ES6 we need babel to transpile it.
+
+
+    gulp.task('build', function () {
+        return browserify({
+            entries: ['./src/App.js'],
+        })
+        .transform(babelify, { presets : ['es2015']})
+        .bundle()
+        .pipe(source('App.js'))
+        .pipe(gulp.dest('dist'));
+    });
+
+
 # Project Setup
 
 # Create basic app
